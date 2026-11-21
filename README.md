@@ -1,5 +1,7 @@
 # Spelunkr Desktop
 
+<p align="center"><img src="assets/icon.png" width="192" alt="Spelunkr television logo in 8-bit Gruvbox colors"></p>
+
 I really just wanted ok subtitles, and something separate from my browser, but then I kept adding stuff. Here you go:
 
 An unofficial desktop app for [spelunkr.tv](https://spelunkr.tv/). Pick a channel, put the video fullscreen, and turn on captions when you need them.
